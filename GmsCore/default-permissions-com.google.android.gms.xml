@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Granted on first boot. Everything else microG can ask for stays off until the user allows it. -->
+<exceptions>
+    <exception package="com.google.android.gms">
+      <!-- Location, for the network location provider -->
+      <permission name="android.permission.ACCESS_COARSE_LOCATION" fixed="false" />
+      <permission name="android.permission.ACCESS_FINE_LOCATION" fixed="false" />
+      <!-- %ACCESS_BACKGROUND_LOCATION% -->
+      <!-- Notifications -->
+      <permission name="android.permission.POST_NOTIFICATIONS" fixed="false" />
+   </exception>
+</exceptions>
